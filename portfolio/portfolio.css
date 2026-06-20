@@ -1,0 +1,149 @@
+/* Root Variables - Light Theme */
+
+:root {
+    --bg-color: #f4f6f9;
+    --text-color: #222;
+    --card-color: #ffffff;
+    --accent-color: #0077ff;
+    --button-text: #fff;
+}
+
+/* Dark Theme */
+
+.dark-mode {
+    --bg-color: #121212;
+    --text-color: #f5f5f5;
+    --card-color: #1e1e1e;
+    --accent-color: #4da3ff;
+    --button-text: #fff;
+}
+
+/* Global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.4s ease,
+                color 0.4s ease;
+    line-height: 1.6;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--card-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    color: var(--accent-color);
+}
+
+.theme-toggle {
+    border: none;
+    background: var(--accent-color);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: rotate(20deg);
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Cards */
+
+.card {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background: var(--card-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: background 0.4s ease;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+/* Skills */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-container span {
+    background: var(--accent-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* Projects */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 119, 255, 0.08);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .card {
+        margin: 20px;
+    }
+}

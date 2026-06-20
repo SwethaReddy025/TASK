@@ -1,0 +1,52 @@
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+/* Cards */
+
+.time-card{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.time-card:hover{
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.25);
+}
+
+/* Numbers Animation */
+
+.time-card h2{
+    font-size: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+/* Status */
+
+#status{
+    font-weight: bold;
+    animation: pulse 1s infinite;
+}
+
+/* Pulse animation */
+
+@keyframes pulse{
+    0%{opacity:1;}
+    50%{opacity:0.5;}
+    100%{opacity:1;}
+}
+
+/* Responsive */
+
+@media(max-width:576px){
+    .time-card h2{
+        font-size:2rem;
+    }
+}
